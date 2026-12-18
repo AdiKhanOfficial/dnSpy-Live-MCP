@@ -1,0 +1,20 @@
+name: Windows build
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  extension:
+    runs-on: windows-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Build extension
+        shell: powershell
+        run: ./scripts/build.ps1
+      - name: Verify tool catalog and approval modes
+        shell: powershell
+        run: ./scripts/catalog.ps1
+      - name: Compile sample
+        run: dotnet build examples/Cart.csproj -c Release
