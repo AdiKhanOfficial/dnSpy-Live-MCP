@@ -5,7 +5,7 @@
 [![Windows build](https://github.com/AdiKhanOfficial/dnSpy-Live-MCP/actions/workflows/build.yml/badge.svg)](https://github.com/AdiKhanOfficial/dnSpy-Live-MCP/actions/workflows/build.yml)
 [![Tools](https://img.shields.io/badge/MCP_tools-55-007ACC)](docs/tools.md)
 [![License](https://img.shields.io/badge/License-GPLv3-blue)](LICENSE)
-![Source preview](https://img.shields.io/badge/status-source_preview-147D72)
+[![Release](https://img.shields.io/github/v/release/AdiKhanOfficial/dnSpy-Live-MCP)](https://github.com/AdiKhanOfficial/dnSpy-Live-MCP/releases/latest)
 
 Select a line in dnSpy and ask **“Who calls this method?”** Your MCP client can read the selection, look up callers and open the relevant code in the same window. Follow the activity in a dockable panel and decide which actions need your approval.
 
@@ -27,7 +27,12 @@ Select a line in dnSpy and ask **“Who calls this method?”** Your MCP client 
 
 ## Quick start
 
-**Source preview.** No release ZIP yet. Use a clean Windows x64 dnSpy installation, Windows PowerShell, Git, the .NET SDK and the .NET Framework 4.8 Developer Pack. See [prerequisites and version notes](docs/setup.md).
+**[Download v1.0.0 for Windows x64](https://github.com/AdiKhanOfficial/dnSpy-Live-MCP/releases/download/v1.0.0/dnSpy-Live-MCP-v1.0.0-windows-x64.zip)** · [Release notes and SHA-256](https://github.com/AdiKhanOfficial/dnSpy-Live-MCP/releases/tag/v1.0.0)
+
+Extract the ZIP and follow INSTALL.md. Copy the contents of the extracted bin folder into the host bin folder with dnSpy closed. Start dnSpy and press **Ctrl+Alt+M**. The optional ngrok agent is separate.
+
+### Build from source
+ Use a clean Windows x64 dnSpy installation, Windows PowerShell, Git, the .NET SDK and the .NET Framework 4.8 Developer Pack. See [prerequisites and version notes](docs/setup.md).
 
 ```powershell
 git clone https://github.com/AdiKhanOfficial/dnSpy-Live-MCP.git
